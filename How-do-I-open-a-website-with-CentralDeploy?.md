@@ -14,6 +14,9 @@
 ![image](https://user-images.githubusercontent.com/74471699/208269820-b8174d03-41fe-4580-985e-d0d0bc5828ae.png)
 
 - Then, double-click on "Prebuilt - Open a website", you should see an input box for a domain.
+
 ![image](https://user-images.githubusercontent.com/74471699/208270183-cc64ae18-1cb7-413e-a704-5b71681d2a87.png)
 
 - Then press OK and it should open Microsoft Edge with that specified webpage.
+
+![image](https://user-images.githubusercontent.com/74471699/208270449-62673e0c-a43e-4d80-9d3c-f4f521eaa6a2.png)
